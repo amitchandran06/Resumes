@@ -9,12 +9,12 @@
 \usepackage{titlesec}
 \usepackage{setspace} % for line spacing
 \usepackage{fontawesome}
-\usepackage[fontsize=11  pt]{scrextend}
+\usepackage[fontsize=10.8  pt]{scrextend}
 
 % Formatting
 \titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
-\setlist[itemize]{noitemsep, topsep=0pt}
-\renewcommand{\baselinestretch}{1.1} % increase line spacing
+\setlist[itemize]{itemsep=2pt, parsep=0pt, topsep=0pt}
+\renewcommand{\baselinestretch}{1.05} % increase line spacing
 \tolerance=1 \emergencystretch=\maxdimen \hyphenpenalty=10000 \hbadness=10000
 \begin{document}
 \pagestyle{empty}
@@ -23,7 +23,7 @@
     \href{mailto:amitchandran06@gmail.com}{amitchandran06@gmail.com} \textbar{} \href{https://www.linkedin.com/in/amit-chandran}{LinkedIn \faLinkedinSquare} \textbar{} \href{https://github.com/amitchandran06}{GitHub \faGithub} \textbar{} \href{https://amitchandran06.github.io/Portfolio/}{Portfolio \faGlobe} \\
     \vspace{0.25cm}
     
-        {\textrm{Multidisciplinary systems engineer with experience developing C++ firmware, low-latency telemetry pipelines, and fully integrated electro-mechanical systems. Proven ability to deliver high-precision software and hardware solutions, including leveraging AI developer tools safely and effectively.}}
+        {\textrm{Multidisciplinary systems engineer focused on embedded firmware, actuator control and real-time robotics, with experience delivering low-latency telemetry pipelines and fully integrated electro-mechanical systems.}}
     
 \end{center}
 \vspace{-0.75cm}
@@ -40,21 +40,24 @@
 \begin{itemize}
     \item Coordinated 10 interns to integrate antenna, firmware, hardware, and software into a continuous RF-to-web telemetry pipeline
     \item Developed a compression algorithm reducing FFT data bandwidth requirements by over \textbf{2500×}, minimising network utilisation whilst preserving critical information
-    \item Automated manual RF signal analysis in MATLAB and reduced complexity from $\mathcal{O}(N^2)$ to $\mathcal{O}(N)$, cutting simulation time by \textbf{99.3\%}
-    \item Launched a student-led cross-functional collaboration initiative, now incorporated into the internship program for future cohorts
+    \item Automated manual RF signal analysis in MATLAB and reduced compression algorithm complexity from $\mathcal{O}(N^2)$ to $\mathcal{O}(N)$, cutting simulation time by \textbf{99.3\%}
 \end{itemize}
 \vspace{-0.75em}
 \section*{Projects / Extracurricular}
-\noindent\textbf{Quadruped QDD Actuator Driver} \hfill \textbf{June 2026 – Present}
+% ---- Chivo / UCL Quadruped Robotics Group (replaces the old "Quadruped QDD Actuator Driver" entry) ----
+% Variants: for software/ML roles, swap bullet 3 (V2 driver) for the reserve ROS bullet below;
+% for hardware roles, swap bullet 5 (ROS) for the reserve debugging bullet.
+\noindent\textbf{Co-Founder – \href{https://www.linkedin.com/company/ucl-quadruped-robotics-group}{UCL Quadruped Robotics Group \faLinkedinSquare}} \hfill \textbf{June 2026 – Present}
 \begin{itemize}
-    \item Designed a bespoke multi-layer PCB with an onboard STM32 and 3-phase inverter to drive robotic actuators, achieving a cost per unit around \textbf{70\%} lower than commercial alternatives
-    \item Developed custom C++ control algorithms for the STM32 to execute closed-loop \textbf{20~kHz} Field-Oriented Control (FOC), providing a modular framework for precise torque and position control
-    \item Integrated the CAN protocol into the firmware, allowing for rapid telemetry exchange across 12 drivers
-    \item Architected a multi-tiered safety system combining hardware-interrupt fault detection and SEGGER RTT logging to safely isolate overcurrent, undervoltage, and CAN  faults
-     
+    \item Co-founded a department-endorsed student research group building Chivo, a 12-DOF quadruped, from scratch, owning the full stack from actuators and drivers up to RL locomotion policies
+    \item Engineered and validated a custom STM32 FOC motor driver, achieving \textbf{over 70\%} lower cost than commercial units, programming C++ firmware for closed-loop \textbf{25~kHz} FOC using impedance control over 1~Mbps CAN
+    \item Devised a custom CAN messaging protocol unifying setpoints, telemetry and fault reporting across all 12 joints, backed by interrupt-driven fault detection and a 1~s ROS~2 heartbeat watchdog
+    \item Designed a custom hub that merges \textbf{4 CAN buses} to connect all 12 actuators to the main computer, where no standard solution exists
+    \item Architected a ROS~2 framework to bench-test a 3-DOF leg, streaming 100~Hz joint setpoints with live telemetry over CAN and wirelessly running gait patterns to validate the mechanical leg drive
+    % Reserve (software): \item Built a ROS~2 actuator node streaming 100~Hz setpoints to each joint, with a 1~s heartbeat watchdog that disables all drivers on loss of link
+    \item Diagnosed bench actuator faults to root cause, tracing jittery actuator motion to a poorly crimped phase connector by analysing FOC waveforms on an oscilloscope
 \end{itemize}
-    
-    
+
 \vspace{0.75em}
 \noindent\textbf{Technical Lead and Drone Controls Engineer – UCL Rover Team} \hfill \textbf{January 2025 – Present}
 \begin{itemize}
@@ -66,16 +69,16 @@
 \noindent\textbf{Smart Pet Feeder – BLE IoT System} \hfill \textbf{October 2025 – March 2026}
 \begin{itemize}
     \item Developed a smart pet feeder using ESP32-S3 C++ firmware, combining a stepper motor and load cell to dispense food portions with \textbf{±1\% mass accuracy} in a closed-loop system
-    \item Implemented an event-driven BLE GATT server (Nordic UART Service) for mobile time-synchronization, eliminating external RTC costs; open-sourced firmware and DfMA CAD models
-    \item Interfaced the feeder with an Android app via BLE, enabling remote feeding and real-time weight monitoring
+    \item Implemented an event-driven BLE GATT server for remote feeding, live weight monitoring and phone time-sync from an Android app, eliminating external RTC costs
 \end{itemize}
 
 
 \section*{Skills}
 \begin{itemize}
     \item \textbf{Programming Languages} – C, C++, Python, MATLAB
-    \item \textbf{Tools / Software} – EasyEDA (PCB), Git, Simulink, Fusion 360, Azure DevOps
-    \item \textbf{Manufacturing / Lab} – Oscilloscopes, Soldering / SMD Rework, 3D Printing, Laser Cutting
+    \item \textbf{Tools / Software} – EasyEDA (PCB), ROS~2, Linux, Git, Simulink, Fusion 360, Azure DevOps
+    \item \textbf{Embedded / Protocols} – STM32, ESP32, CAN, UART, SPI, BLE, MAVLink, SWD debugging (SEGGER RTT)
+    \item \textbf{Manufacturing / Lab} – Oscilloscopes, Soldering / SMD Rework, 3D Printing
 \end{itemize}
 
 \end{document}
