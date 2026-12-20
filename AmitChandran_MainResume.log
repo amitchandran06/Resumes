@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.7.3)  12 DEC 2026 23:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.7.3)  19 DEC 2026 22:45
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -229,13 +229,17 @@ LaTeX Warning: Command \@footnotemark  has changed.
                Check if current package is valid.
 
 )
+
+LaTeX Font Warning: Font shape `T1/cmr/m/n' in size <10.5> not available
+(Font)              size <10.95> substituted on input line 13.
+
 LaTeX Info: Redefining \oldstylenums on input line 19.
 LaTeX Font Info:    Trying to load font information for T1+XCharter-TLF on input line 19.
- (C:\Users\Amit\AppData\Local\Programs\MiKTeX\tex/latex/xcharter\t1xcharter-tlf.fd
+(C:\Users\Amit\AppData\Local\Programs\MiKTeX\tex/latex/xcharter\t1xcharter-tlf.fd
 File: T1XCharter-TLF.fd 2017/06/25 (autoinst) Font definitions for T1/XCharter-TLF.
 )
 LaTeX Font Info:    Font shape `T1/XCharter-TLF/m/n' will be
-(Font)              scaled to size 10.8pt on input line 19.
+(Font)              scaled to size 10.5pt on input line 19.
  (C:\Users\Amit\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count305
@@ -287,7 +291,7 @@ LaTeX Font Info:    ... okay on input line 19.
 * \marginparwidth=57.0pt
 * \marginparsep=11.0pt
 * \columnsep=10.0pt
-* \skip\footins=9.71997pt plus 4.31952pt minus 2.16045pt
+* \skip\footins=9.44997pt plus 4.19952pt minus 2.10043pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
@@ -303,50 +307,50 @@ Package hyperref Info: Link coloring OFF on input line 19.
 \openout3 = `AmitChandran_MainResume.out'.
 
 LaTeX Font Info:    Font shape `T1/XCharter-TLF/m/n' will be
-(Font)              scaled to size 22.39926pt on input line 22.
+(Font)              scaled to size 21.77705pt on input line 22.
 LaTeX Font Info:    Font shape `T1/XCharter-TLF/b/n' will be
-(Font)              scaled to size 22.39926pt on input line 22.
+(Font)              scaled to size 21.77705pt on input line 22.
 LaTeX Font Info:    Trying to load font information for U+fontawesometwo on input line 23.
  (C:\Users\Amit\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome\ufontawesometwo.fd
 File: ufontawesometwo.fd 2016/05/22 Font definitions for U/fontawesometwo.
 )
 LaTeX Font Info:    Font shape `T1/XCharter-TLF/m/n' will be
-(Font)              scaled to size 12.95996pt on input line 30.
+(Font)              scaled to size 12.59996pt on input line 30.
 LaTeX Font Info:    Font shape `T1/XCharter-TLF/b/n' will be
-(Font)              scaled to size 12.95996pt on input line 30.
+(Font)              scaled to size 12.59996pt on input line 30.
 LaTeX Font Info:    Font shape `T1/XCharter-TLF/b/n' will be
-(Font)              scaled to size 10.8pt on input line 31.
+(Font)              scaled to size 10.5pt on input line 31.
 LaTeX Font Info:    Trying to load font information for TS1+XCharter-TLF on input line 33.
  (C:\Users\Amit\AppData\Local\Programs\MiKTeX\tex/latex/xcharter\ts1xcharter-tlf.fd
 File: TS1XCharter-TLF.fd 2020/05/25 (msharpe) Font definitions for TS1/XCharter-TLF.
 )
 LaTeX Font Info:    Font shape `TS1/XCharter-TLF/m/n' will be
-(Font)              scaled to size 10.8pt on input line 33.
+(Font)              scaled to size 10.5pt on input line 33.
 LaTeX Font Info:    Font shape `TS1/XCharter-TLF/b/n' will be
-(Font)              scaled to size 10.8pt on input line 42.
-LaTeX Font Info:    Calculating math sizes for size <10.8> on input line 43.
+(Font)              scaled to size 10.5pt on input line 42.
+LaTeX Font Info:    Calculating math sizes for size <10.5> on input line 44.
 
 
-LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <7.55997> not available
-(Font)              size <8> substituted on input line 43.
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <10.5> not available
+(Font)              size <10.95> substituted on input line 44.
 
 
-LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <7.55997> not available
-(Font)              size <8> substituted on input line 43.
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <10.5> not available
+(Font)              size <10.95> substituted on input line 44.
 
 
-LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <7.55997> not available
-(Font)              size <8> substituted on input line 43.
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <10.5> not available
+(Font)              size <10.95> substituted on input line 44.
 
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.8> on input line 43.
+(Font)              <10.5> on input line 44.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7.55997> on input line 43.
+(Font)              <7.34996> on input line 44.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5.4> on input line 43.
+(Font)              <5.25> on input line 44.
 
 LaTeX Font Warning: Font shape `U/fontawesometwo/b/n' undefined
-(Font)              using `U/fontawesometwo/m/n' instead on input line 50.
+(Font)              using `U/fontawesometwo/m/n' instead on input line 51.
 
 [1
 
@@ -358,7 +362,7 @@ L3 programming layer <2026-06-18>
 
 
 LaTeX Font Warning: Size substitutions with differences
-(Font)              up to 0.44003pt have occurred.
+(Font)              up to 0.45pt have occurred.
 
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
@@ -367,15 +371,15 @@ Package rerunfilecheck Info: File `AmitChandran_MainResume.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 12415 strings out of 467510
- 199942 string characters out of 5409281
- 666681 words of memory out of 5000000
- 41503 multiletter control sequences out of 15000+600000
- 671116 words of font info for 63 fonts, out of 8000000 for 9000
+ 12409 strings out of 467510
+ 199891 string characters out of 5409281
+ 667688 words of memory out of 5000000
+ 41500 multiletter control sequences out of 15000+600000
+ 670204 words of font info for 60 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  108i,5n,107p,468b,474s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome/FontAwesome.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/xcharter/XCharter-Bold.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/xcharter/XCharter-Roman.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on AmitChandran_MainResume.pdf (1 page, 188271 bytes).
+<C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome/FontAwesome.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/xcharter/XCharter-Bold.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/xcharter/XCharter-Roman.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/Amit/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+Output written on AmitChandran_MainResume.pdf (1 page, 189180 bytes).
 PDF statistics:
  61 PDF objects out of 1000 (max. 8388607)
  2 named destinations out of 1000 (max. 500000)

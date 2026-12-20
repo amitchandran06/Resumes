@@ -9,7 +9,7 @@
 \usepackage{titlesec}
 \usepackage{setspace} % for line spacing
 \usepackage{fontawesome}
-\usepackage[fontsize=10.8  pt]{scrextend}
+\usepackage[fontsize=10.5  pt]{scrextend}
 
 % Formatting
 \titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
@@ -40,16 +40,17 @@
 \begin{itemize}
     \item Coordinated 10 interns to integrate antenna, firmware, hardware, and software into a continuous RF-to-web telemetry pipeline
     \item Developed a compression algorithm reducing FFT data bandwidth requirements by over \textbf{2500×}, minimising network utilisation whilst preserving critical information
-    \item Automated manual RF signal analysis in MATLAB and reduced compression algorithm complexity from $\mathcal{O}(N^2)$ to $\mathcal{O}(N)$, cutting simulation time by \textbf{99.3\%}
+    \item Automated manual RF signal analysis in MATLAB and reduced compression 
+     complexity from $\mathcal{O}(N^2)$ to $\mathcal{O}(N)$, cutting simulation time by \textbf{99.3\%}
 \end{itemize}
 \vspace{-0.75em}
 \section*{Projects / Extracurricular}
 % ---- Chivo / UCL Quadruped Robotics Group (replaces the old "Quadruped QDD Actuator Driver" entry) ----
 % Variants: for software/ML roles, swap bullet 3 (V2 driver) for the reserve ROS bullet below;
 % for hardware roles, swap bullet 5 (ROS) for the reserve debugging bullet.
-\noindent\textbf{Co-Founder – \href{https://www.linkedin.com/company/ucl-quadruped-robotics-group}{UCL Quadruped Robotics Group \faLinkedinSquare}} \hfill \textbf{June 2026 – Present}
+\noindent\textbf{Co-Founder | Hardware Lead | Controls – \href{https://www.linkedin.com/company/ucl-quadruped-robotics-group}{UCL Quadruped Robotics Group \faLinkedinSquare}} \hfill \textbf{June 2026 – Present}
 \begin{itemize}
-    \item Co-founded a department-endorsed student research group building Chivo, a 12-DOF quadruped, from scratch, owning the full stack from actuators and drivers up to RL locomotion policies
+    \item Co-founded a department-endorsed student research group building Chivo, a 12-DOF quadruped from scratch, including pitching and securing \textbf{£8,000} of funding
     \item Engineered and validated a custom STM32 FOC motor driver, achieving \textbf{over 70\%} lower cost than commercial units, programming C++ firmware for closed-loop \textbf{25~kHz} FOC using impedance control over 1~Mbps CAN
     \item Devised a custom CAN messaging protocol unifying setpoints, telemetry and fault reporting across all 12 joints, backed by interrupt-driven fault detection and a 1~s ROS~2 heartbeat watchdog
     \item Designed a custom hub that merges \textbf{4 CAN buses} to connect all 12 actuators to the main computer, where no standard solution exists
@@ -59,8 +60,9 @@
 \end{itemize}
 
 \vspace{0.75em}
-\noindent\textbf{Technical Lead and Drone Controls Engineer – UCL Rover Team} \hfill \textbf{January 2025 – Present}
+\noindent\textbf{Technical Lead | Controls Engineer – UCL Rover Team} \hfill \textbf{January 2025 – Present}
 \begin{itemize}
+    \item Responsible for the entire rover's technical architecture; ensuring seamless integration of Mechanical, Electrical and Control systems through conducting technical reviews and budget management
     \item Programmed an edge-computing vision pipeline in Python and OpenCV on a Raspberry Pi to track ArUco markers in real-time, with an average pose error of \textbf{$<$1cm}
     \item Established a robust UDP telemetry link to stream positional data seamlessly from the edge device to a high-level MATLAB/Simulink control model
     \item Built a UART-based MAVLink telemetry architecture connecting Simulink models directly to an STM32H743 flight controller for real-time flight control
